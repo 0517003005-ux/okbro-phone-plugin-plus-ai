@@ -1,0 +1,19 @@
+name: PhonePlugin
+version: 1.0.0
+main: me.server.phone.PhonePlugin
+api-version: '1.21'
+depend: [Vault]
+softdepend: [Essentials, floodgate]
+description: Craftable 3D phone with calls, messages, photos, announcements and marketplace
+commands:
+  phone:
+    description: Phone commands
+    usage: /phone [give|open|call|msg|answer|decline|hangup|photo|announce]
+    aliases: [cellphone]
+permissions:
+  phone.use:
+    default: true
+  phone.give:
+    default: op
+  phone.announce:
+    default: op
